@@ -22,19 +22,17 @@ vendor \
 ├── symphony\
 ├── thomas-thony\
 ├── vlucas\
-└── autoload.php \
+└── autoload.php 
 
 Now let's take a closer look to the thomas-thony folder, the sub-folder safephp will open and you will see this structure : \
-vendor \
-├── bin \
-├── composer \
-├── graham-campbell\
-├── phar-io\
-├── phpdocumentor\
-├── phpmailer\
-├── phpoption \
-├── symphony\
-├── thomas-thony\
-├── vlucas\
-└── autoload.php \
+thomas-thony\safephp \
+├── .github \
+├── .vscode \
+├── Components\
+├── config\
+├── Pages\
+├── scripts\
+├── src\
+├── styles \
+├── tests
 
