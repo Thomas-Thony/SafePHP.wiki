@@ -33,7 +33,7 @@ SMTP_PORT = "Your SMTP Port here" # Note: The default one is 465, if you enabled
 Replace each text "Your ..... here" by the actual value.
 
 ### PHP Configuration and Apache setup
-To make theses files efficients, put them on the root of your project.
+To make theses files efficients, put them on the root of your project, you can modify them as much as you want.
 
 ### Router php
 The router.php file is used to navigate between Test pages of each classes.
