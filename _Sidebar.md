@@ -9,3 +9,4 @@
 ### [Use environnement variables](https://github.com/Thomas-Thony/SafePHP/wiki/Configuration/_edit#use-environnement-variables)
 ### [PHP Configuration and Apache setup](https://github.com/Thomas-Thony/SafePHP/wiki/Configuration/_edit#php-configuration-and-apache-setup)
 ### [Router PHP](https://github.com/Thomas-Thony/SafePHP/wiki/Configuration/_edit#router-php)
+### [Database Configuration](https://github.com/Thomas-Thony/SafePHP/wiki/Configuration/_edit#database-configuration)
