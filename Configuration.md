@@ -30,4 +30,9 @@ SMTP_HOST = "Your STMP Host here"
 SMTP_PASSWORD = "Your SMTP Password here"
 SMTP_PORT = "Your SMTP Port here" # Note: The default one is 465, if you enabled `SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS`, please use port 587 
 ```
+Replace each text "Your ..... here" by the actual value.
 
+### PHP Configuration and Apache setup
+
+### Router php
+The router.php file is used to navigate between Test pages of each classes.
