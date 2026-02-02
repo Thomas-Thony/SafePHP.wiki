@@ -6,7 +6,7 @@
 ### 🗃️[SafePHP's structure](https://github.com/Thomas-Thony/SafePHP/wiki/Getting-started#safephps-structure)
 
 ## ⚙️[Configuration](https://github.com/Thomas-Thony/SafePHP/wiki/Configuration)
-### [Use environnement variables](https://github.com/Thomas-Thony/SafePHP/wiki/Configuration/_edit#use-environnement-variables)
-### [PHP Configuration and Apache setup](https://github.com/Thomas-Thony/SafePHP/wiki/Configuration/_edit#php-configuration-and-apache-setup)
-### [Router PHP](https://github.com/Thomas-Thony/SafePHP/wiki/Configuration/_edit#router-php)
-### [Database Configuration](https://github.com/Thomas-Thony/SafePHP/wiki/Configuration/_edit#database-configuration)
+### <img width='50' src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHaNT3Fi8RMNUpPDk-Zddeo2FTvDN3Sye5AA&s"/> [Use environnement variables](https://github.com/Thomas-Thony/SafePHP/wiki/Configuration/_edit#use-environnement-variables)
+### <img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/php.png" alt="php" title="php"/>[PHP Configuration and Apache setup](https://github.com/Thomas-Thony/SafePHP/wiki/Configuration/_edit#php-configuration-and-apache-setup)
+### <img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/php.png" alt="php" title="php"/>[Router PHP](https://github.com/Thomas-Thony/SafePHP/wiki/Configuration/_edit#router-php)
+### <img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/mysql.png" alt="MySQL" title="MySQL"/>[Database Configuration](https://github.com/Thomas-Thony/SafePHP/wiki/Configuration/_edit#database-configuration)
