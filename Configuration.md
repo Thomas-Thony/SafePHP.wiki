@@ -37,3 +37,5 @@ To make php.ini and .htaccess files efficients, put them on the root of your pro
 
 ### Router php
 The router.php file is used to navigate between Test pages of each classes.
+
+### Database Configuration
