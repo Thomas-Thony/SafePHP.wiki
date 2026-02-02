@@ -1,4 +1,4 @@
-# Home
+# [Home](https://github.com/Thomas-Thony/SafePHP/wiki)
 ## [Getting Started](https://github.com/Thomas-Thony/SafePHP/wiki/Getting-started)
 ### [Before Anything](https://github.com/Thomas-Thony/SafePHP/wiki/Getting-started#before-anything-)
 ### [Installation](https://github.com/Thomas-Thony/SafePHP/wiki/Getting-started#installation)
