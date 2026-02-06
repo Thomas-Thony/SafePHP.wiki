@@ -10,7 +10,8 @@ To include the file, you must declare a folder for each type of file :
 ```php
 <?php
  $pagesFolder = "./your_folder_direction_here";
-$pagesFolder = "./your_folder_direction_here";
+ $stylesFolder = "./your_folder_direction_here";
+ $scriptsFolder = "./your_folder_direction_here";
 ?>
 ```
 
