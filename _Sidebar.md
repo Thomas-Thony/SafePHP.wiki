@@ -10,3 +10,7 @@
 ### <img width="30" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/php.png" alt="php" title="php"/>[PHP Configuration and Apache setup](https://github.com/Thomas-Thony/SafePHP/wiki/Configuration/_edit#php-configuration-and-apache-setup)
 ### <img width="30" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/php.png" alt="php" title="php"/>[Router PHP](https://github.com/Thomas-Thony/SafePHP/wiki/Configuration/_edit#router-php)
 ### <img width="30" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/mysql.png" alt="MySQL" title="MySQL"/>[Database Configuration](https://github.com/Thomas-Thony/SafePHP/wiki/Configuration/_edit#database-configuration)
+
+## Use secrets keys
+
+## Create your own router
