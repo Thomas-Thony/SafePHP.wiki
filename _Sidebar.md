@@ -13,4 +13,4 @@
 
 ## Use secrets keys
 
-## Create your own router
+## [Create your own router](https://github.com/Thomas-Thony/SafePHP/wiki/Create-your-own-router)
