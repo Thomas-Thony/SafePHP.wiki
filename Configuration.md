@@ -7,7 +7,7 @@ config\
 ├── php.ini \
 ├── router.php
 
-### Use environnement variables
+### Declare environnement variables
 For full operation of SafePHP, make sur to rename .env.example as .env.
 
 Here's now what the dotenv file looks like : 
