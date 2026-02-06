@@ -47,3 +47,21 @@ Then, create a Router object :
 ### Create links an redirection 
 
 Now that your router is ready to be used, let's start with classic link function : 
+
+```php
+<?php
+  //We consider here the router object is already created
+  /*
+    Params: 
+    1. Type of ressource (page, style or script), 
+    2. Index of the element on the list 
+    3. If the type of ressource choosen is page, then give a name to the link to display. Otherwise, we don't need it.
+  */ 
+  
+  $router->createLink("page", 3, "link"); 
+  $router->createLink("style", 4);
+  $router->createLink("script", 5);
+?>
+
+```
+
