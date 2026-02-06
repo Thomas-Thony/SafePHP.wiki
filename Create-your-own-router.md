@@ -44,7 +44,7 @@ Then, create a Router object :
 ?>
 ```
 
-### Create links an redirection 
+### Create links and redirection 
 
 Now that your router is ready to be used, let's start with classic link function : 
 
@@ -62,6 +62,8 @@ Now that your router is ready to be used, let's start with classic link function
   $router->createLink("style", 4);
   $router->createLink("script", 5);
 ?>
-
 ```
+Now, we can do a proper redirection with the **linkTo** function : 
 
+```php
+```
