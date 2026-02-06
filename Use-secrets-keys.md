@@ -1,5 +1,4 @@
-# Use secret keys
-## .ENV file 
+## .ENV file(s)
 ### Secret class
 
 The class secret is based on the package vlucas\dotenv.
