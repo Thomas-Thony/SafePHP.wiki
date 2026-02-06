@@ -12,6 +12,7 @@
 ### <img width="30" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/mysql.png" alt="MySQL" title="MySQL"/>[Database Configuration](https://github.com/Thomas-Thony/SafePHP/wiki/Configuration/_edit#database-configuration)
 
 ## [Use secrets keys](https://github.com/Thomas-Thony/SafePHP/wiki/Use-secrets-keys)
+### [Secret Class](https://github.com/Thomas-Thony/SafePHP/wiki/Use-secrets-keys#secret-class)
 
 ## [Create your own router](https://github.com/Thomas-Thony/SafePHP/wiki/Create-your-own-router)
 ### [Requirements](https://github.com/Thomas-Thony/SafePHP/wiki/Create-your-own-router#requirements)
