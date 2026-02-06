@@ -43,3 +43,7 @@ Then, create a Router object :
   $router = new Router($whiteListOfPage, $whiteListOfStyle, $whiteListOfScript, $whiteListOfCodeAccess, $pagesFolder, $stylesFolder, $scriptsFolder);
 ?>
 ```
+
+### Create links an redirection 
+
+Now that your router is ready to be used, let's start with classic link function : 
