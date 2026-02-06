@@ -16,7 +16,8 @@ To include the file, you must declare a folder for each type of file :
 ?>
 ```
 
-For each list, you need this template of array : 
+For each list, you need this template of array :
+```php 
 $anArray = [
    "Key" => "File to include" //From the folder you declare sooner
 ]
@@ -25,7 +26,7 @@ $anArray = [
 $anArrayOfAccess = [
   "key" => value
 ];
-
+```
 ### Create router
 Then, create a Router object :
 ```php
