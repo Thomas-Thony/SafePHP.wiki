@@ -70,7 +70,7 @@ Now, we can do a proper redirection with the **linkTo** function :
    /*
       Params : 
         1. The index of the list
-        2. The session to verify if it's validate or not
+        2. The session to verify his access
    */
    $router->linkTo("6", $_SESSION["you_session"]);
 ?>
