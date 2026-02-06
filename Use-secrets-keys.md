@@ -12,6 +12,6 @@ To get the env variables, construct a Secret object like this :
   $secret->getEnv(); // Load the .env file
 
   // Now you can use the classic $_ENV superglobal by doing : 
-  $aKeyValue = $_ENV["Some_Key"];
+  $aKeyValue = $_ENV["SOME_KEY"];
 ?>
 ```
