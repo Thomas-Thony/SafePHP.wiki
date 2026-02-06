@@ -66,4 +66,12 @@ Now that your router is ready to be used, let's start with classic link function
 Now, we can do a proper redirection with the **linkTo** function : 
 
 ```php
+<?php
+   /*
+      Params : 
+        1. The index of the list
+        2. The session to verify if it's validate or not
+   */
+   $router->linkTo("6", $_SESSION["you_session"]);
+?>
 ```
